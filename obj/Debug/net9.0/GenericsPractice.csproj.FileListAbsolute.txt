@@ -1,0 +1,14 @@
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/GenericsPractice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/GenericsPractice.AssemblyInfoInputs.cache
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/GenericsPractice.AssemblyInfo.cs
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/GenericsPractice.csproj.CoreCompileInputs.cache
+/Users/christiandpano/Sandbox-Console/GenericsPractice/bin/Debug/net9.0/GenericsPractice
+/Users/christiandpano/Sandbox-Console/GenericsPractice/bin/Debug/net9.0/GenericsPractice.deps.json
+/Users/christiandpano/Sandbox-Console/GenericsPractice/bin/Debug/net9.0/GenericsPractice.runtimeconfig.json
+/Users/christiandpano/Sandbox-Console/GenericsPractice/bin/Debug/net9.0/GenericsPractice.dll
+/Users/christiandpano/Sandbox-Console/GenericsPractice/bin/Debug/net9.0/GenericsPractice.pdb
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/GenericsPractice.dll
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/refint/GenericsPractice.dll
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/GenericsPractice.pdb
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/GenericsPractice.genruntimeconfig.cache
+/Users/christiandpano/Sandbox-Console/GenericsPractice/obj/Debug/net9.0/ref/GenericsPractice.dll
